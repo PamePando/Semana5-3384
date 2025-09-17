@@ -1,0 +1,8 @@
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\bin\Debug\Semana5-3384.exe.config
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\bin\Debug\Semana5-3384.exe
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\bin\Debug\Semana5-3384.pdb
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\obj\Debug\Semana5-3384.csproj.AssemblyReference.cache
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\obj\Debug\Semana5-3384.csproj.CoreCompileInputs.cache
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\obj\Debug\Semana5-3384.exe
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\obj\Debug\Semana5-3384.pdb
+C:\Users\pamep\source\repos\Semana5-3384\Semana5-3384\obj\Debug\Semana5-3384.exe.config
